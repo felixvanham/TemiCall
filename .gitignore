@@ -1,0 +1,17 @@
+# Generated build output
+build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Settings specific to one computer
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys
+*.jks
+*.keystore
